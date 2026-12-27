@@ -1,0 +1,8 @@
+# Copy to common/ssh-config and edit; restore.sh links it as ~/.ssh/config.
+Host myserver
+  HostName server.example.com
+  User me
+
+Host *
+  IdentityFile ~/.ssh/id_ed25519
+  IdentitiesOnly yes
